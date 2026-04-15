@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx vite:*)",
+      "Bash(file c:/TASK/HarnessTOGO/src/assets/image/*)",
+      "Bash(npm install:*)"
+    ]
+  }
+}

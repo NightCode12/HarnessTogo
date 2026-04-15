@@ -1,0 +1,297 @@
+/* ════════════════════════════════════════════
+   TEAM PAGE
+   ════════════════════════════════════════════ */
+
+/* ── Hero Banner ── */
+.tm-hero {
+  position: relative;
+  height: 480px;
+  overflow: hidden;
+  margin-top: 72px;
+}
+.tm-hero__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 30%;
+}
+.tm-hero__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 40%, var(--color-bg) 100%);
+}
+
+/* ── About Section ── */
+.tm-about {
+  padding: 80px 0 60px;
+  text-align: center;
+}
+.tm-about h2 {
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  color: var(--color-primary);
+  margin-bottom: 24px;
+}
+.tm-about p {
+  max-width: 780px;
+  margin: 0 auto;
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: var(--color-text-secondary);
+}
+
+/* ── Our Team ── */
+.tm-team {
+  padding: 60px 0 100px;
+}
+.tm-team h2 {
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  color: var(--color-primary);
+  margin-bottom: 40px;
+}
+
+/* Member Card */
+.tm-member {
+  border: 1px solid var(--color-border);
+  border-radius: 20px;
+  margin-bottom: 16px;
+  overflow: hidden;
+  background: var(--color-bg-card);
+  transition: background 0.3s, border-color 0.3s;
+}
+.tm-member:hover {
+  background: var(--color-bg-card-hover);
+  border-color: rgba(255, 255, 255, 0.1);
+}
+.tm-member--open {
+  background: var(--color-bg-card-hover);
+  border-color: rgba(0, 155, 222, 0.25);
+}
+
+.tm-member__header {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 24px 32px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.tm-member__photo {
+  width: 180px;
+  height: 240px;
+  border-radius: 18px;
+  overflow: hidden;
+  flex-shrink: 0;
+  border: 2px solid rgba(255, 255, 255, 0.08);
+  transition: border-color 0.3s;
+}
+.tm-member--open .tm-member__photo {
+  border-color: var(--color-primary);
+}
+.tm-member__photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.tm-member__info {
+  flex: 1;
+}
+.tm-member__info h3 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+.tm-member__title {
+  font-size: 0.92rem;
+  color: var(--color-primary);
+  font-weight: 500;
+  font-style: italic;
+}
+
+.tm-member__arrow {
+  width: 24px;
+  height: 24px;
+  color: var(--color-text-secondary);
+  flex-shrink: 0;
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), color 0.3s;
+}
+.tm-member--open .tm-member__arrow {
+  transform: rotate(180deg);
+  color: var(--color-primary);
+}
+
+/* Expandable body */
+.tm-member__body {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.tm-member--open .tm-member__body {
+  max-height: 1000px;
+}
+
+.tm-member__content {
+  padding: 0 32px 32px;
+  padding-left: 236px;
+}
+.tm-member__content p {
+  font-size: 0.92rem;
+  line-height: 1.75;
+  color: var(--color-text-secondary);
+  margin-bottom: 20px;
+}
+
+.tm-member__contact {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.tm-member__contact a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-primary);
+  transition: opacity 0.25s;
+}
+.tm-member__contact a:hover {
+  opacity: 0.8;
+}
+
+/* ── Togo Story ── */
+.tm-story {
+  padding: 100px 0;
+  border-top: 1px solid var(--color-border);
+}
+.tm-story h2 {
+  font-size: clamp(1.6rem, 3.5vw, 2.2rem);
+  font-weight: 900;
+  margin-bottom: 28px;
+}
+.tm-story p {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: var(--color-text-secondary);
+  margin-bottom: 32px;
+  max-width: 800px;
+}
+.tm-story blockquote {
+  padding: 28px 32px;
+  background: var(--color-bg-card);
+  border-left: 3px solid var(--color-primary);
+  border-radius: 0 16px 16px 0;
+  font-size: 0.95rem;
+  font-style: italic;
+  line-height: 1.75;
+  color: var(--color-text-secondary);
+  max-width: 800px;
+}
+
+/* ── Contact ── */
+.tm-contact {
+  padding: 100px 0;
+  border-top: 1px solid var(--color-border);
+}
+.tm-contact__inner {
+  max-width: 700px;
+  margin: 0 auto;
+}
+.tm-contact h2 {
+  font-size: clamp(1.6rem, 3.5vw, 2.2rem);
+  font-weight: 900;
+  color: var(--color-primary);
+  margin-bottom: 12px;
+}
+.tm-contact__sub {
+  font-size: 1.1rem;
+  color: var(--color-text-secondary);
+  margin-bottom: 40px;
+}
+
+.tm-contact__form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.tm-contact__row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.tm-contact__form .field {
+  display: flex;
+  flex-direction: column;
+}
+.tm-contact__form label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  margin-bottom: 8px;
+}
+.tm-contact__form label em {
+  font-style: normal;
+  font-weight: 400;
+  color: var(--color-text-muted);
+  font-size: 0.78rem;
+}
+.tm-contact__form input,
+.tm-contact__form textarea {
+  width: 100%;
+  padding: 14px 18px;
+  border-radius: 12px;
+  border: 1px solid var(--color-border-strong);
+  background: var(--color-bg-card);
+  color: var(--color-text);
+  font-size: 0.95rem;
+  font-family: inherit;
+  transition: all 0.3s;
+}
+.tm-contact__form input:focus,
+.tm-contact__form textarea:focus {
+  border-color: var(--color-primary);
+  background: rgba(0, 155, 222, 0.04);
+  box-shadow: 0 0 0 4px rgba(0, 155, 222, 0.08);
+  outline: none;
+}
+.tm-contact__form textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+.tm-contact__form .btn {
+  align-self: flex-start;
+  margin-top: 4px;
+}
+
+/* ═══════════════════════
+   RESPONSIVE
+   ═══════════════════════ */
+
+@media (max-width: 768px) {
+  .tm-hero { height: 260px; margin-top: 64px; }
+
+  .tm-member__header {
+    padding: 18px 20px;
+    gap: 16px;
+  }
+  .tm-member__photo { width: 120px; height: 160px; border-radius: 14px; }
+  .tm-member__info h3 { font-size: 1.1rem; }
+
+  .tm-member__content {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .tm-contact__row { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 480px) {
+  .tm-hero { height: 200px; }
+  .tm-member__photo { width: 100px; height: 130px; border-radius: 12px; }
+}
